@@ -12,7 +12,7 @@ Saya adalah seorang mahasiswa Teknik Kimia yang memiliki minat kuat di bidang pe
 
 ---
 
-### 💻 Bahasa yang Sedang Dipelajari
+### Bahasa yang Sedang Dipelajari
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
@@ -24,7 +24,7 @@ Saya adalah seorang mahasiswa Teknik Kimia yang memiliki minat kuat di bidang pe
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=hamzahffcl&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hamzahffcl&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
