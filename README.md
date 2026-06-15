@@ -8,7 +8,7 @@
 
 Saya adalah seorang mahasiswa Teknik Kimia yang memiliki minat kuat di bidang pemrograman. Saat ini saya sedang mendalami pengembangan perangkat lunak secara otodidak. Saya senang belajar teknologi baru dan menerapkan logika pemrograman dalam memecahkan masalah.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=22C55E&vCenter=true&width=435&lines=i+code+sometimes;Powered+by+C8H10N4O2;Hello+World!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=22C55E&vCenter=true&width=435&lines=i+code+sometimes;Powered+by+C8H10N4O2;Hello+World.bas)](https://git.io/typing-svg)
 
 ---
 
